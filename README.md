@@ -1,6 +1,6 @@
 # Codex 侧栏导航（codex-sidebar-rail）
 
-Codex++ 拓展（0.1.2）。在 Codex 26.1212.4238.0 的平铺侧栏左侧恢复一条 52px 的独立图标导航栏，并把 Codex++ 的四个入口、本地额度环接回去。
+Codex++ 拓展（0.1.3）。在 Codex 26.1212.4238.0 的平铺侧栏左侧恢复一条 52px 的独立图标导航栏，并把 Codex++ 的四个入口、本地额度环接回去。
 
 ## 背景
 
@@ -25,7 +25,7 @@ Codex++ 拓展（0.1.2）。在 Codex 26.1212.4238.0 的平铺侧栏左侧恢复
 
 | 文件 | 说明 |
 |---|---|
-| `codexpp.json` | Codex++ 清单（id `codex-sidebar-rail`、version 0.1.2、renderer `renderer.js`、engines codexpp 1） |
+| `codexpp.json` | Codex++ 清单（id `codex-sidebar-rail`、version 0.1.3、renderer `renderer.js`、engines codexpp 1） |
 | `renderer.js` | 全部实现：样式注入、rail 挂载、镜像/同步/转发、卸载清理 |
 
 ## 安装 / 更新
@@ -49,3 +49,7 @@ Codex++ 拓展（0.1.2）。在 Codex 26.1212.4238.0 的平铺侧栏左侧恢复
 - 镜像源按钮 `position:absolute; visibility:hidden`；点「插件」进插件页且两侧 `aria-current=page`；点「更多」出现 `[role=menu]`（rect `(73,319) 172×84`，「定时任务 / 自定义边栏」）；点「设置」出现菜单（rect `(53,701) 335×187`）；Esc 后 `aria-expanded` 恢复 `false`；悬停「插件」出现提示「插件」。
 - 点「主页」回新聊天视图；点 rail「拓展」打开 Codex++ 页面（列表含「侧栏导航」）；再点「主页」关闭页面回到新聊天视图。
 - 侧栏折叠后 rail 随 root 移除，展开后重建且标签齐全。
+
+## 许可
+
+[PolyForm Noncommercial License 1.0.0](LICENSE)（SPDX: PolyForm-Noncommercial-1.0.0）：仅限非商业用途，不得用于商业目的。
