@@ -1,0 +1,15 @@
+{
+  "id": "codex-sidebar-rail",
+  "engines": {
+    "codexpp": 1
+  },
+  "name": "侧栏导航",
+  "version": "0.1.2",
+  "description": "恢复 Codex 左侧独立图标导航栏：主页、插件、更多、个人资料入口，并接入 Codex++ 入口与本地额度环。",
+  "renderer": [
+    "renderer.js"
+  ],
+  "permissions": {
+    "routes": []
+  }
+}
